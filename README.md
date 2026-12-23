@@ -1,14 +1,12 @@
 <h2 align="center">Hi 👋, I'm Lashen Martino</h2>
 
-<img width="42%" align="right" alt="" src="https://raw.githubusercontent.com/onimur/.github/master/.resources/git-header.svg" />
-
-- 🌱 I’m currently learning **Programming**
+<img width="35%" align="right" alt="" src="https://raw.githubusercontent.com/onimur/.github/master/.resources/git-header.svg" />&nbsp;
 
 - 🤝 I’m an Undergraduate at **University of Westminster**
 
-- 💬 Ask me about **Java** & **React**
+- 🌱 I’m currently learning **Programming** & interested in **DevOps**
 
-- 🚀 Pursuing a career in Coding
+- 📫 Reach me: lashenmartino@gmail.com
 
 ---
 
@@ -16,14 +14,13 @@
 <p align="center">
 <a href="https://linkedin.com/in/lashen-martino"><img src="https://github.com/tandpfun/skill-icons/blob/main/icons/LinkedIn.svg" height="40"/></a>&nbsp;
 <a href="https://medium.com/@lashenmartino"><img src="https://github.com/user-attachments/assets/41aaa46e-5f40-43b2-94cd-c384c8438b1b" height="40"/></a>&nbsp;
-<a href="https://stackoverflow.com/users/23076639"><img src="https://github.com/tandpfun/skill-icons/blob/main/icons/StackOverflow-Dark.svg" height="40"/></a>
 </p>
 
 ---
 
 <h3 align="center">Languages & Tools:</h3>
 <p align="center">
-<a href="https://skillicons.dev" target="_blank"><img class="item" src="https://skillicons.dev/icons?i=react,java,spring,html,css,js,ts,nodejs,expressjs,mysql,mongodb,git,php,py,selenium,tailwindcss,bootstrap,mui,figma,docker,go,terraform,aws&theme=dark&perline=10"/</a> 
+<a href="https://skillicons.dev" target="_blank"><img class="item" src="https://skillicons.dev/icons?i=react,java,spring,html,css,js,ts,nodejs,expressjs,mysql,mongodb,git,php,py,selenium,tailwindcss,bootstrap,mui,figma,docker,go,aws,kubernetes&theme=dark&perline=10"/</a> 
 </p>
 
 ---
